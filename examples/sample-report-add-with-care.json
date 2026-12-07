@@ -1,0 +1,28 @@
+{
+  "pair": "BNB/USDT",
+  "chain": "BSC",
+  "pool_type": "volatile",
+  "score": 80,
+  "verdict": "ADD WITH CARE",
+  "total_apr_pct": 35.0,
+  "impermanent_loss_pct": -5.7191,
+  "expected_gross_usd": 172.6,
+  "impermanent_loss_cost_usd": 57.19,
+  "entry_exit_fees_usd": 2.0,
+  "expected_net_usd": 113.41,
+  "deposit_share_of_tvl_pct": 0.05,
+  "hard_blockers": [],
+  "flags": [
+    {
+      "deduction": 20,
+      "code": "il_high",
+      "message": "Impermanent loss -5.72% at the expected price move."
+    }
+  ],
+  "green_flags": [
+    "Fee APR 25% is real trading-fee yield, not just emissions.",
+    "Pool TVL $2,000,000 is deep.",
+    "Pool/venue is audited."
+  ],
+  "unknown_facts": []
+}

@@ -1,0 +1,59 @@
+{
+  "pair": "MOON/USDT",
+  "chain": "BSC",
+  "pool_type": "concentrated",
+  "score": 0,
+  "verdict": "DO NOT ADD",
+  "total_apr_pct": 52.0,
+  "impermanent_loss_pct": -50.9288,
+  "expected_gross_usd": 64.11,
+  "impermanent_loss_cost_usd": 254.64,
+  "entry_exit_fees_usd": 10.0,
+  "expected_net_usd": -200.53,
+  "deposit_share_of_tvl_pct": 5.0,
+  "hard_blockers": [
+    "Lockup is 180 days but your horizon is only 90 days \u2014 funds stay locked past when you need them.",
+    "Expected net is $-200.53: fees+rewards $64.11 do not cover impermanent loss $254.64 plus entry/exit fees $10.00 over 90 days."
+  ],
+  "flags": [
+    {
+      "deduction": 30,
+      "code": "il_severe",
+      "message": "Impermanent loss -50.93% at the expected price move \u2014 very large versus simply holding."
+    },
+    {
+      "deduction": 15,
+      "code": "reward_dependent",
+      "message": "Reward APR 50% dwarfs fee APR 2% \u2014 yield depends on emissions that can end or dump."
+    },
+    {
+      "deduction": 15,
+      "code": "tvl_thin",
+      "message": "Pool TVL $10,000 is thin \u2014 exit can move price."
+    },
+    {
+      "deduction": 15,
+      "code": "unaudited",
+      "message": "Pool/venue is not audited \u2014 contract risk on top of IL."
+    },
+    {
+      "deduction": 10,
+      "code": "concentrated_range",
+      "message": "Concentrated range needs active rebalancing; out-of-range earns nothing while IL remains."
+    },
+    {
+      "deduction": 8,
+      "code": "lockup",
+      "message": "LP is locked 180 days \u2014 cannot exit if price diverges."
+    },
+    {
+      "deduction": 10,
+      "code": "volume_low",
+      "message": "24h volume under 5% of TVL \u2014 fee APR may not persist."
+    }
+  ],
+  "green_flags": [],
+  "unknown_facts": [
+    "reward_token_same_as_pair"
+  ]
+}

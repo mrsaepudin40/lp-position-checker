@@ -1,0 +1,1 @@
+{"audited":true,"chain":"BSC","deposit_usd":1000,"entry_fee_usd":0.5,"exit_fee_usd":0.5,"expected_price_ratio_change_pct":0.2,"fee_apr_pct":8,"horizon_days":180,"lockup_days":0,"pair":"USDC/USDT","pool_tvl_usd":5000000,"pool_type":"stable","reward_apr_pct":2,"reward_token_same_as_pair":false,"volume_24h_usd":500000}

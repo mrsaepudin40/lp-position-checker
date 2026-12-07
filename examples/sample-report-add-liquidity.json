@@ -1,0 +1,23 @@
+{
+  "pair": "USDC/USDT",
+  "chain": "BSC",
+  "pool_type": "stable",
+  "score": 100,
+  "verdict": "ADD LIQUIDITY",
+  "total_apr_pct": 10.0,
+  "impermanent_loss_pct": 0.0,
+  "expected_gross_usd": 49.32,
+  "impermanent_loss_cost_usd": 0.0,
+  "entry_exit_fees_usd": 1.0,
+  "expected_net_usd": 48.32,
+  "deposit_share_of_tvl_pct": 0.02,
+  "hard_blockers": [],
+  "flags": [],
+  "green_flags": [
+    "Impermanent loss only 0.00% at the expected price move.",
+    "Fee APR 8% is real trading-fee yield, not just emissions.",
+    "Pool TVL $5,000,000 is deep.",
+    "Pool/venue is audited."
+  ],
+  "unknown_facts": []
+}
